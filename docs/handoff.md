@@ -4,13 +4,11 @@ This file is one replaceable checkpoint for another AI agent or session. It does
 
 ## Current checkpoint
 
-- **Task/status:** Student starter ready for an instructor-assigned task; no implementation task is active.
-- **Scope:** Two independent packages, `microservices/` and `web/`; shared English documentation.
-- **Branch:** Expected `main`; verify the actual checkout before working.
-- **Changes in progress:** None carried forward from the documentation refresh.
-- **Verification:** Documentation baseline reviewed on 2026-10-09; see [CR-0001](archive/0001-documentation-baseline.md). This was a documentation-only change; no new runtime pass is claimed.
-- **Blockers:** None for the documentation baseline. Package/runtime checks and skill discovery must be established in the environment used for the next task.
-- **Next action:** Read the user's task, verify the checkout below, select paths with [codemap](codemap.md), then follow the relevant testing and skill rules.
+- **Task/status** Emerald Products CRUD is implemented on `week6-ip`. The [API contract](contracts/products.v1.md) remains proposed.
+- **Scope** The new endpoint uses the existing SQLite `resources` table and maps `isActive` to `isAvailable`. The health and catalog endpoints still pass their regression tests.
+- **Red/Green** From `microservices/`, `DATABASE_PATH=:memory: bun test test/product.test.ts` initially failed because the routes returned 404. After implementation the 20 focused cases passed. The [CRUD tests](../microservices/test/product.test.ts) use a separate in-memory database populated by the repository migrations.
+- **Package check** `bun --bun run check` passed with Bun 1.4.2, including ESLint, TypeScript, and 39 tests.
+- **Runtime check** Applied `bun run db:migrate` to a fresh SQLite database and started `bun run start`. Health, catalog, and all five CRUD routes were exercised over HTTP, including 404, 409, and 422 responses. Prepared the default local database with `bun run db:migrate` and stopped the smoke-test server.
 
 ## Resume
 
