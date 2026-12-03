@@ -4,33 +4,49 @@ This repository is a student starting point for two courses. Each course has an 
 
 ## Before starting
 
-Install Git and **Bun 1.4.2**. The Web toolchain also requires **Node.js 22.17 or newer**, because tools may invoke Node through their executable shebang. Bun remains the only package manager. Playwright requires matching Chromium binaries and supported operating-system libraries; see [testing](docs/testing.md).
+For Windows users, the course setup uses **WSL with Ubuntu or Debian**. Run the commands in this README in the WSL terminal. Install Git inside WSL before cloning. The setup script installs **Bun 1.4.2** and a supported **Node.js** version inside the same distro when needed.
 
-Clone this repository, or the copy assigned by the instructor, and open its root in your editor:
+Clone this repository, or the copy assigned by the instructor, into your WSL home directory:
 
-```sh
-git clone https://github.com/xkalux/Scaffold-Microservice-and-Web-Development.git
-cd Scaffold-Microservice-and-Web-Development
-bun --version
-node --version
+```bash
+cd ~
+git clone https://github.com/thanathonSO/IP-MD-Work-Lab-GodJa.git
+cd IP-MD-Work-Lab-GodJa
 ```
 
-A private repository requires GitHub access. Confirm the versions against [toolchain](docs/toolchain.md) before installing. Do not update dependencies or lockfiles to resolve a setup failure without instructor authorization.
+A private repository requires GitHub access. See [toolchain](docs/toolchain.md) for the pinned versions.
+
+## Set up both courses
+
+From the repository root in WSL, run:
+
+```bash
+bash scripts/setup-wsl.sh
+```
+
+The script installs missing system tools and the latest Node.js LTS if Node.js is missing or older than 22.17. It uses the course's pinned Bun version to install both packages from their lockfiles, then installs Chromium and its system libraries for Playwright. If a system package step needs administrator permissions, it will prompt for your WSL `sudo` password. Run the setup command as your regular WSL user.
+
+If a different Bun version is already installed, setup uses a separate copy. To use that copy for the commands below in a later terminal, run:
+
+```bash
+export PATH="${XDG_DATA_HOME:-$HOME/.local/share}/course-setup/bun-1.4.2/bin:$PATH"
+```
+
+See [testing](docs/testing.md) for browser setup troubleshooting.
 
 ## Start Microservices
 
-From the repository root:
+After setup, run from the repository root:
 
 ```sh
 cd microservices
-bun install --frozen-lockfile
 bun run db:migrate
 bun run db:seed
 bun run check
 bun run dev
 ```
 
-The starter serves `GET /health` at `http://localhost:3000/health` by default. SQLite migration and seed commands prepare `microservices/data/catalog.sqlite`. The starter does not yet expose product or authentication APIs. Stop the server with Ctrl+C.
+The API runs on `http://localhost:3000` by default and serves `GET /health` and `GET /api/v1/catalog/products`. The catalog route reads sample products from memory. SQLite migration and seed commands prepare `microservices/data/catalog.sqlite`. Stop the server with Ctrl+C.
 
 ## Start Web
 
@@ -38,8 +54,6 @@ Open another terminal at the repository root:
 
 ```sh
 cd web
-bun install --frozen-lockfile
-bun run test:e2e:install
 bun run check
 bun run dev
 ```
