@@ -16,3 +16,4 @@ export const resources = sqliteTable("resources", {
   createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
 });
 
+

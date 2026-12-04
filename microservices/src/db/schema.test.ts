@@ -52,3 +52,5 @@ test("id เป็น NULL ถูกปฏิเสธด้วย NOT NULL", ()
     expect(() => insert.run("EQ-003", "ไม่มีรหัส", Date.now()))
         .toThrow(/NOT NULL constraint failed: resources\.id/);
 });
+
+
