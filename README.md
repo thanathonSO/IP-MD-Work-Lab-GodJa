@@ -2,7 +2,7 @@
 
 This repository is a student starting point for two courses. Each course has an independent package and Bun lockfile; shared development guidance is in [docs/index.md](docs/index.md). Weekly lessons and assignment instructions are provided separately by the instructor.
 
-## งานล่าสุด: Week 7 auth demo
+## 📌 งานล่าสุด: Week 7 auth demo
 
 งาน Week 7 เรื่องเช็กสิทธิ์ด้วย Cookie ฝั่ง Microservices API ดูค่า `demo_session` ในคำขอ แล้วตอบ 401 (ยังไม่ล็อกอิน), 403 (สิทธิ์ไม่พอ) หรือ 200
 
