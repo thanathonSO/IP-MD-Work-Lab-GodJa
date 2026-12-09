@@ -11,7 +11,7 @@ This repository is a student starting point for two courses. Each course has an 
 | โค้ด auth routes | [microservices/src/auth.ts](microservices/src/auth.ts) |
 | เทสต์ (4 เคส) | [microservices/test/auth.test.ts](microservices/test/auth.test.ts) |
 | Contract (status และ JSON ที่คาดหวัง) | [docs/contracts/week7-auth-demo.v1.md](docs/contracts/week7-auth-demo.v1.md) |
-| แผนงาน (Plan) | [docs/microservices/week7-auth-plan.md](docs/microservices/week7-auth-plan.md) |
+| แผนงาน (auth-plan) | [docs/microservices/week7-auth-plan.md](docs/microservices/week7-auth-plan.md) |
 | ผลเทสต์และ curl (Act 3) | [docs/microservices/act-3_ตังค์_5.md](docs/microservices/act-3_%E0%B8%95%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B9%8C_5.md) |
 | Pull request | [#10](https://github.com/thanathonSO/IP-MD-Work-Lab-GodJa/pull/10) |
 
