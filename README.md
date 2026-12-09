@@ -34,6 +34,31 @@ export PATH="${XDG_DATA_HOME:-$HOME/.local/share}/course-setup/bun-1.4.2/bin:$PA
 
 See [testing](docs/testing.md) for browser setup troubleshooting.
 
+## Latest work: Week 7 auth demo
+
+Added a small cookie-based login demo to Microservices. A request is checked by its `demo_session` cookie, and the API answers 401 (not logged in), 403 (wrong role) or 200.
+
+| What | Link |
+|---|---|
+| Code: auth routes | [microservices/src/auth.ts](microservices/src/auth.ts) |
+| Tests (4 cases) | [microservices/test/auth.test.ts](microservices/test/auth.test.ts) |
+| Contract: expected status and JSON | [docs/contracts/week7-auth-demo.v1.md](docs/contracts/week7-auth-demo.v1.md) |
+| Plan | [docs/microservices/week7-auth-plan.md](docs/microservices/week7-auth-plan.md) |
+| Test and curl results (Act 3) | [docs/microservices/act-3_ตังค์_5.md](docs/microservices/act-3_%E0%B8%95%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B9%8C_5.md) |
+| Pull request | [#10](https://github.com/thanathonSO/IP-MD-Work-Lab-GodJa/pull/10) |
+
+Two routes, both need the cookie:
+
+- `GET /api/v1/week7/demo/products` works for any logged-in user
+- `GET /api/v1/week7/demo/admin/audit` works for admin only
+
+To try it, start the API (see below) and run:
+
+```sh
+curl -i -H "Cookie: demo_session=week7-test-buyer" http://localhost:3000/api/v1/week7/demo/products
+curl -i -H "Cookie: demo_session=week7-test-admin" http://localhost:3000/api/v1/week7/demo/admin/audit
+```
+
 ## Start Microservices
 
 After setup, run from the repository root:
