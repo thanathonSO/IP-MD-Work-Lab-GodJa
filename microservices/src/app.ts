@@ -1,6 +1,7 @@
 import { Elysia, t } from "elysia";
 import { getCatalogProducts } from "./catalog";
 import { db } from "./db/client";
+import { authDemoRoutes } from "./auth"
 import {
   CodeAlreadyExistsError,
   createResource,
@@ -9,6 +10,7 @@ import {
   listResources,
   updateResource,
 } from "./resources";
+
 
 const CatalogProductSchema = t.Object({
   id: t.String(),
@@ -63,6 +65,7 @@ const productNotFound = {
 
 export function createApp(database = db) {
   return new Elysia()
+    .use(authDemoRoutes)
     .get(
       "/health",
       () => ({ status: "ok" as const }),
