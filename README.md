@@ -2,6 +2,31 @@
 
 This repository is a student starting point for two courses. Each course has an independent package and Bun lockfile; shared development guidance is in [docs/index.md](docs/index.md). Weekly lessons and assignment instructions are provided separately by the instructor.
 
+## งานล่าสุด: Week 7 auth demo
+
+เพิ่มระบบเช็กสิทธิ์ด้วย Cookie ให้ฝั่ง Microservices API ดูค่า `demo_session` ในคำขอ แล้วตอบ 401 (ยังไม่ล็อกอิน), 403 (สิทธิ์ไม่พอ) หรือ 200
+
+| เรื่อง | ลิงก์ |
+|---|---|
+| โค้ด auth routes | [microservices/src/auth.ts](microservices/src/auth.ts) |
+| เทสต์ (4 เคส) | [microservices/test/auth.test.ts](microservices/test/auth.test.ts) |
+| Contract (status และ JSON ที่คาดหวัง) | [docs/contracts/week7-auth-demo.v1.md](docs/contracts/week7-auth-demo.v1.md) |
+| แผนงาน | [docs/microservices/week7-auth-plan.md](docs/microservices/week7-auth-plan.md) |
+| ผลเทสต์และ curl (Act 3) | [docs/microservices/act-3_ตังค์_5.md](docs/microservices/act-3_%E0%B8%95%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B9%8C_5.md) |
+| Pull request | [#10](https://github.com/thanathonSO/IP-MD-Work-Lab-GodJa/pull/10) |
+
+มี 2 route ต้องแนบ Cookie ทั้งคู่
+
+- `GET /api/v1/week7/demo/products` ผู้ใช้ที่ล็อกอินแล้วเรียกได้ทุกคน
+- `GET /api/v1/week7/demo/admin/audit` เรียกได้เฉพาะ admin
+
+ลองยิงได้หลังเปิด API (ดูหัวข้อ Start Microservices):
+
+```sh
+curl -i -H "Cookie: demo_session=week7-test-buyer" http://localhost:3000/api/v1/week7/demo/products
+curl -i -H "Cookie: demo_session=week7-test-admin" http://localhost:3000/api/v1/week7/demo/admin/audit
+```
+
 ## Before starting
 
 For Windows users, the course setup uses **WSL with Ubuntu or Debian**. Run the commands in this README in the WSL terminal. Install Git inside WSL before cloning. The setup script installs **Bun 1.4.2** and a supported **Node.js** version inside the same distro when needed.
@@ -33,31 +58,6 @@ export PATH="${XDG_DATA_HOME:-$HOME/.local/share}/course-setup/bun-1.4.2/bin:$PA
 ```
 
 See [testing](docs/testing.md) for browser setup troubleshooting.
-
-## Latest work: Week 7 auth demo
-
-Added a small cookie-based login demo to Microservices. A request is checked by its `demo_session` cookie, and the API answers 401 (not logged in), 403 (wrong role) or 200.
-
-| What | Link |
-|---|---|
-| Code: auth routes | [microservices/src/auth.ts](microservices/src/auth.ts) |
-| Tests (4 cases) | [microservices/test/auth.test.ts](microservices/test/auth.test.ts) |
-| Contract: expected status and JSON | [docs/contracts/week7-auth-demo.v1.md](docs/contracts/week7-auth-demo.v1.md) |
-| Plan | [docs/microservices/week7-auth-plan.md](docs/microservices/week7-auth-plan.md) |
-| Test and curl results (Act 3) | [docs/microservices/act-3_ตังค์_5.md](docs/microservices/act-3_%E0%B8%95%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B9%8C_5.md) |
-| Pull request | [#10](https://github.com/thanathonSO/IP-MD-Work-Lab-GodJa/pull/10) |
-
-Two routes, both need the cookie:
-
-- `GET /api/v1/week7/demo/products` works for any logged-in user
-- `GET /api/v1/week7/demo/admin/audit` works for admin only
-
-To try it, start the API (see below) and run:
-
-```sh
-curl -i -H "Cookie: demo_session=week7-test-buyer" http://localhost:3000/api/v1/week7/demo/products
-curl -i -H "Cookie: demo_session=week7-test-admin" http://localhost:3000/api/v1/week7/demo/admin/audit
-```
 
 ## Start Microservices
 
