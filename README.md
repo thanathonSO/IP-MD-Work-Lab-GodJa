@@ -4,7 +4,7 @@ This repository is a student starting point for two courses. Each course has an 
 
 ## 📌 งานล่าสุด: Week 7 auth demo
 
-งาน Week 7 เรื่องเช็กสิทธิ์ด้วย Cookie ฝั่ง Microservices API ดูค่า `demo_session` ในคำขอ แล้วตอบ 401 (ยังไม่ล็อกอิน), 403 (สิทธิ์ไม่พอ) หรือ 200
+งาน Week 7 รายวิชา IP เรื่องเช็กสิทธิ์ด้วย Cookie ฝั่ง Microservices API ดูค่า `demo_session` ในคำขอ แล้วตอบ 401 (ยังไม่ล็อกอิน), 403 (สิทธิ์ไม่พอ) หรือ 200
 
 | เรื่อง | ลิงก์ |
 |---|---|
