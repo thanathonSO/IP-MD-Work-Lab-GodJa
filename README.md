@@ -1,6 +1,6 @@
 # Microservices and Web Development starter
 
-## งานล่าสุดบนกิ่งนี้ — Web Development Week 7 Action 2
+## 📌 งานล่าสุดบนกิ่งนี้ — Web Development Week 7 Action 2
 
 กิ่ง `act-2/tung` จัดทำขึ้นชั่วคราวเพื่อให้สมาชิกกลุ่มตรวจงานส่วนของตัง ได้แก่ การตรวจรูปแบบข้อมูล การโหลดรายการทรัพยากร และเมนูร่วมของ Week 7
 
