@@ -1,8 +1,24 @@
 # Microservices and Web Development starter
 
+## Web Development Week 7 — Action 2 (ส่วนข้อมูล)
+
+ส่วนนี้เตรียมตัวตรวจและโหลดข้อมูลทรัพยากร พร้อมเมนูร่วมและข้อมูลจำลองสำหรับ Week 7
+
+- [resource.ts](web/src/lib/week7/resource.ts) — ชนิดข้อมูลและการตรวจรูปแบบรายการทรัพยากร
+- [+page.ts](web/src/routes/week7/+page.ts) — การโหลดข้อมูลและจัดการสถานะของผลลัพธ์
+- [+layout.svelte](web/src/routes/week7/+layout.svelte) — เมนูร่วมของหน้าทรัพยากรและหน้าบัญชี
+- [resources.json](web/static/week7/resources.json) — ข้อมูลจำลองที่หน้าเว็บโหลดจาก `/week7/resources.json`
+- [week7-load.test.ts](web/test/week7-load.test.ts) — เทสต์ตัวโหลด ครอบคลุมข้อมูลปกติ ข้อมูลว่าง และข้อผิดพลาด
+
+[ผลการตรวจสอบ](docs/web/week7-action2-test-results.md)
+
+ส่วนนี้ยังไม่รวมหน้าแสดงรายการ หน้า account และ E2E ของเส้นทาง Week 7 ซึ่งเป็นงานแยก
+
+## เกี่ยวกับ Repository
+
 This repository is a student starting point for two courses. Each course has an independent package and Bun lockfile; shared development guidance is in [docs/index.md](docs/index.md). Weekly lessons and assignment instructions are provided separately by the instructor.
 
-## 📌 งานล่าสุด: Week 7 auth demo
+## Microservices Week 7 auth demo
 
 งาน Week 7 รายวิชา IP เรื่องเช็กสิทธิ์ด้วย Cookie ฝั่ง Microservices API ดูค่า `demo_session` ในคำขอ แล้วตอบ 401 (ยังไม่ล็อกอิน), 403 (สิทธิ์ไม่พอ) หรือ 200
 
