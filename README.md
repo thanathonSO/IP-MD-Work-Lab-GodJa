@@ -1,14 +1,18 @@
 # Microservices and Web Development starter
 
-## 📌 งานล่าสุดบนกิ่งนี้ — Web Development Week 7 Action 2
+## Web Development Week 7 — Action 2 (ส่วนข้อมูล)
 
-กิ่ง `act-2/tung` จัดทำขึ้นชั่วคราวเพื่อให้สมาชิกกลุ่มตรวจงานส่วนของตัง ได้แก่ การตรวจรูปแบบข้อมูล การโหลดรายการทรัพยากร และเมนูร่วมของ Week 7
+ส่วนนี้เตรียมตัวตรวจและโหลดข้อมูลทรัพยากร พร้อมเมนูร่วมและข้อมูลจำลองสำหรับ Week 7
 
 - [resource.ts](web/src/lib/week7/resource.ts) — ชนิดข้อมูลและการตรวจรูปแบบรายการทรัพยากร
 - [+page.ts](web/src/routes/week7/+page.ts) — การโหลดข้อมูลและจัดการสถานะของผลลัพธ์
 - [+layout.svelte](web/src/routes/week7/+layout.svelte) — เมนูร่วมของหน้าทรัพยากรและหน้าบัญชี
+- [resources.json](web/static/week7/resources.json) — ข้อมูลจำลองที่หน้าเว็บโหลดจาก `/week7/resources.json`
+- [week7-load.test.ts](web/test/week7-load.test.ts) — เทสต์ตัวโหลด ครอบคลุมข้อมูลปกติ ข้อมูลว่าง และข้อผิดพลาด
 
-[ไฟล์ทดสอบและผลการตรวจสอบ](docs/web/week7-action2-test-results.md)
+[ผลการตรวจสอบ](docs/web/week7-action2-test-results.md)
+
+ส่วนนี้ยังไม่รวมหน้าแสดงรายการ หน้า account และ E2E ของเส้นทาง Week 7 ซึ่งเป็นงานแยก
 
 ## เกี่ยวกับ Repository
 
