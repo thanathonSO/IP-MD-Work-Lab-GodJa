@@ -1,4 +1,4 @@
-# Week 7 — SvelteKit
+# 7️⃣ Week 7 — SvelteKit
 
 [กลับหน้ารวมงานวิชา MD](actions.md)
 
