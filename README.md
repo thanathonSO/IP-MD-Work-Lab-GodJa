@@ -10,7 +10,7 @@
 
 ลองรัน `bun run dev` จากโฟลเดอร์ `web/` แล้วเปิด `/week7`
 
-## 📌 งานล่าสุด: Week 7 auth demo
+## 📌 Week 7 auth demo — วิชา Microservices
 
 งาน Week 7 รายวิชา IP เรื่องเช็กสิทธิ์ด้วย Cookie ฝั่ง Microservices API ดูค่า `demo_session` ในคำขอ แล้วตอบ 401 (ยังไม่ล็อกอิน), 403 (สิทธิ์ไม่พอ) หรือ 200
 
