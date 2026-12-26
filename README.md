@@ -1,5 +1,15 @@
 # Microservices and Web Development starter
 
+## 🧭 งานล่าสุด — Action MD (1–3) - Week7
+
+งานวิชา Web Development ใช้ SvelteKit ทำหน้าทรัพยากรและหน้าบัญชีตัวอย่าง
+
+- **Action 1** วางแผนสองหน้าและเตรียมข้อมูล JSON [แผนงาน](docs/web/week7-route-plan.md)
+- **Action 2** ทำเมนูร่วม โหลดรายการ และเพิ่มปุ่มทดลองเข้าสู่ระบบ [โค้ดหน้าเว็บ](web/src/routes/week7)
+- **Action 3** ทดสอบการเปลี่ยนหน้า ปุ่ม และกรณีโหลดข้อมูลผิดพลาด [เทสต์ Playwright](web/e2e/week7-routing-load.spec.ts)
+
+ลองรัน `bun run dev` จากโฟลเดอร์ `web/` แล้วเปิด `/week7`
+
 ## Web Development Week 7 — Action 2 (ส่วนข้อมูล)
 
 ส่วนนี้เตรียมตัวตรวจและโหลดข้อมูลทรัพยากร พร้อมเมนูร่วมและข้อมูลจำลองสำหรับ Week 7

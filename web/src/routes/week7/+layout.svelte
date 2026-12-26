@@ -4,14 +4,10 @@
   let { children }: { children: Snippet } = $props();
 </script>
 
-<svelte:head>
-  <title>Week 7 — Routing and data loading</title>
-</svelte:head>
-
-<header>
-  <nav aria-label="เมนูตัวอย่าง Week 7">
-    <a href="/week7">หน้าทรัพยากร</a>
-    <a href="/week7/account">หน้าบัญชีตัวอย่าง</a>
+<header class="border-b border-slate-200 bg-white">
+  <nav aria-label="เมนูตัวอย่าง Week 7" class="mx-auto flex max-w-3xl flex-wrap gap-x-6 gap-y-2 px-4 py-4">
+    <a class="underline" href="/week7">หน้าทรัพยากร</a>
+    <a class="underline" href="/week7/account">หน้าบัญชีตัวอย่าง</a>
   </nav>
 </header>
 
