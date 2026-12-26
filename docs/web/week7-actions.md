@@ -1,6 +1,6 @@
 # 7️⃣ Week 7 — SvelteKit
 
-[กลับหน้ารวมงานวิชา MD](actions.md)
+[⬅️ กลับหน้ารวมงานวิชา MD](actions.md)
 
 ### Action 1
 
