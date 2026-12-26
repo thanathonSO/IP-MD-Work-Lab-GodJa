@@ -1,8 +1,8 @@
 # Microservices and Web Development starter
 
-## 🧭 งานล่าสุด — Action MD (1–3) - Week7
+## 🧭 งาน Action วิชา MD (Web Development)
 
-[เปิดรายละเอียด Action 1–3 ของ Week 7](docs/web/week7-actions.md)
+[เปิดหน้ารวมงานแยกตามสัปดาห์](docs/web/actions.md)
 
 ## 📌 Week 7 auth demo — Internet Programing (IP)
 
