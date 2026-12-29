@@ -1,47 +1,9 @@
 # Microservices and Web Development starter
 
-## 🧭 งาน Action วิชา MD (Web Development)
+## 🧭 งาน Action
 
-[เปิดหน้ารวมงานแยกตามสัปดาห์](docs/web/actions.md)
-
-## 📌 Week 7 auth demo — Internet Programing (IP)
-
-งาน Week 7 รายวิชา IP เรื่องเช็กสิทธิ์ด้วย Cookie ฝั่ง Microservices API ดูค่า `demo_session` ในคำขอ แล้วตอบ 401 (ยังไม่ล็อกอิน), 403 (สิทธิ์ไม่พอ) หรือ 200
-
-| เรื่อง | ลิงก์ |
-|---|---|
-| โค้ด auth routes | [microservices/src/auth.ts](microservices/src/auth.ts) |
-| เทสต์ (4 เคส) | [microservices/test/auth.test.ts](microservices/test/auth.test.ts) |
-| Contract (status และ JSON ที่คาดหวัง) | [docs/contracts/week7-auth-demo.v1.md](docs/contracts/week7-auth-demo.v1.md) |
-| แผนงาน (auth-plan) | [docs/microservices/week7-auth-plan.md](docs/microservices/week7-auth-plan.md) |
-| ผลเทสต์และ curl (Act 3) | [docs/microservices/act-3_ตังค์_5.md](docs/microservices/act-3_%E0%B8%95%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B9%8C_5.md) |
-| Pull request | [#10](https://github.com/thanathonSO/IP-MD-Work-Lab-GodJa/pull/10) |
-
-มี 2 route ต้องแนบ Cookie ทั้งคู่
-
-- `GET /api/v1/week7/demo/products` ผู้ใช้ที่ล็อกอินแล้วเรียกได้ทุกคน
-- `GET /api/v1/week7/demo/admin/audit` เรียกได้เฉพาะ admin
-
-ลองยิงได้หลังเปิด API (ดูหัวข้อ Start Microservices):
-
-```sh
-curl -i -H "Cookie: demo_session=week7-test-buyer" http://localhost:3000/api/v1/week7/demo/products
-curl -i -H "Cookie: demo_session=week7-test-admin" http://localhost:3000/api/v1/week7/demo/admin/audit
-```
-
-## Web Development Week 7 — Action 2 (ส่วนข้อมูล)
-
-ส่วนนี้เตรียมตัวตรวจและโหลดข้อมูลทรัพยากร พร้อมเมนูร่วมและข้อมูลจำลองสำหรับ Week 7
-
-- [resource.ts](web/src/lib/week7/resource.ts) — ชนิดข้อมูลและการตรวจรูปแบบรายการทรัพยากร
-- [+page.ts](web/src/routes/week7/+page.ts) — การโหลดข้อมูลและจัดการสถานะของผลลัพธ์
-- [+layout.svelte](web/src/routes/week7/+layout.svelte) — เมนูร่วมของหน้าทรัพยากรและหน้าบัญชี
-- [resources.json](web/static/week7/resources.json) — ข้อมูลจำลองที่หน้าเว็บโหลดจาก `/week7/resources.json`
-- [week7-load.test.ts](web/test/week7-load.test.ts) — เทสต์ตัวโหลด ครอบคลุมข้อมูลปกติ ข้อมูลว่าง และข้อผิดพลาด
-
-[ผลการตรวจสอบ](docs/web/week7-action2-test-results.md)
-
-ส่วนนี้ยังไม่รวมหน้าแสดงรายการ หน้า account และ E2E ของเส้นทาง Week 7 ซึ่งเป็นงานแยก
+- [วิชา IP (Internet Programming)](docs/microservices/actions.md)
+- [วิชา MD (Web Development)](docs/web/actions.md)
 
 ## เกี่ยวกับ Repository
 

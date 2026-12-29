@@ -18,6 +18,7 @@
 - [ตัวโหลด JSON](../../web/src/routes/week7/+page.ts)
 - [หน้าทรัพยากรและปุ่มเข้าสู่ระบบตัวอย่าง](../../web/src/routes/week7/+page.svelte)
 - [หน้าบัญชีตัวอย่าง](../../web/src/routes/week7/account/+page.svelte)
+- [ผลตรวจส่วนข้อมูล](week7-action2-test-results.md)
 
 ลองรัน `bun run dev` จากโฟลเดอร์ `web/` แล้วเปิด `/week7`
 
